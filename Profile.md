@@ -1,4 +1,3 @@
-# Full name
+# Full name & Nickname
   - Punnaphop Meerit
-# Nickname
   - Third
