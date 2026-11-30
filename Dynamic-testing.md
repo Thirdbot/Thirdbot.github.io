@@ -1,6 +1,8 @@
 # Keyword คือ Dynamic Testing
 
 ## นิยาม
+> นิยามจาก [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#d) เเละ [ISTQB Glossary](https://glossary.istqb.org/en_US/term/dynamic-testing)
+
 ### นิยามตาม [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#d)
 - When the system under test is executed and its behavior is observed.
 
