@@ -3,21 +3,21 @@
 ## นิยาม 
 
 ### นิยามตาม [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#d)
-    - When the system under test is executed and its behavior is observed.
+- When the system under test is executed and its behavior is observed.
 
 
 ### นิยามตาม [ISTQB Glossary](https://glossary.istqb.org/en_US/term/dynamic-testing)
-    - A test approach that involves test execution of a test item.
+- A test approach that involves test execution of a test item.
 
 ## คำเเปลจาก Gen Ai
 > คำเเปลจาก Gemini เเละ ChatGPT
 
 ### Gemini
-    - เเปลความจาก [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#d) เป็น การทดสอบที่เกิดขึ้นเมื่อมีการรัน (execute) ระบบที่ต้องการทดสอบจริง และสังเกตพฤติกรรมการทำงานของระบบนั้น
-    - เเปลความจาก [ISTQB Glossary](https://glossary.istqb.org/en_US/term/dynamic-testing) เป็น แนวทางการทดสอบที่เกี่ยวข้องกับการสั่งรัน (Execute) ชิ้นงานหรือซอฟต์แวร์ที่ต้องการทดสอบ
+- เเปลความจาก [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#d) เป็น การทดสอบที่เกิดขึ้นเมื่อมีการรัน (execute) ระบบที่ต้องการทดสอบจริง และสังเกตพฤติกรรมการทำงานของระบบนั้น
+- เเปลความจาก [ISTQB Glossary](https://glossary.istqb.org/en_US/term/dynamic-testing) เป็น แนวทางการทดสอบที่เกี่ยวข้องกับการสั่งรัน (Execute) ชิ้นงานหรือซอฟต์แวร์ที่ต้องการทดสอบ
 ### ChatGPT
-    - เเปลความจาก [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#d) เป็น การรันระบบที่ทดสอบ แล้วสังเกตพฤติกรรมของระบบ
-    - เเปลความจาก [ISTQB Glossary](https://glossary.istqb.org/en_US/term/dynamic-testing) เป็น แนวทางทดสอบที่มีการรันสิ่งที่ต้องการทดสอบ
+- เเปลความจาก [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#d) เป็น การรันระบบที่ทดสอบ แล้วสังเกตพฤติกรรมของระบบ
+- เเปลความจาก [ISTQB Glossary](https://glossary.istqb.org/en_US/term/dynamic-testing) เป็น แนวทางทดสอบที่มีการรันสิ่งที่ต้องการทดสอบ
 
 ## ตัวอย่างในชีวิตประจำวันหรืออาจพบเจอในการทำงาน
 > เปิดแอปให้ทำงาน แล้วทดลองใช้งานเพื่อดูว่าแอปตอบสนองอย่างไร (รันระบบเเล้วสังเกตพฤติกรรมของระบบ)
