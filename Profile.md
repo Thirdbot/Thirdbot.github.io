@@ -1,7 +1,5 @@
 # My Profile
 
----
-
 ## Full name & Nickname
 - Punnaphop Meerit
 - Third
