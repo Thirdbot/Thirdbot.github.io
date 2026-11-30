@@ -1,7 +1,6 @@
 # My Profile
-## Full name
+## Full name && Nickname
 - Punnaphop Meerit
-## Nickname
 - Third
 ## Profile pic.
-![Mr.dawg](images/dawg.png)
+[Mr.dawg](images/dawg.png)
