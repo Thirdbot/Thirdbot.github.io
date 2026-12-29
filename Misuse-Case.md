@@ -2,7 +2,7 @@
 
 ## 1. มี Actors กับ Use cases
 
-![Shot 1: Actors and use cases](imgs/misuse-case/shot1.png)
+![Shot 1: Actors and use cases](https://warincode.github.io/imgs/misuse-case/shot1.png)
 
 _ภาพนี้แสดงการทำงานปกติของระบบ ยังไม่มีผู้ไม่หวังดี_
 
@@ -18,7 +18,7 @@ _ภาพนี้แสดงการทำงานปกติของร�
 
 ## 2. เพิ่ม Misactors กับ Misuse cases
 
-![Shot 2: Misactor and misuse cases](imgs/misuse-case/shot2.png)
+![Shot 2: Misactor and misuse cases](https://warincode.github.io/imgs/misuse-case/shot2.png)
 
 _ภาพนี้เพิ่มผู้ไม่หวังดีและวิธีที่ใช้โจมตีระบบ เพื่อดูว่า Use case ปกติถูกนำไปใช้ในทางที่ผิดได้อย่างไร_
 
@@ -34,7 +34,7 @@ _ภาพนี้เพิ่มผู้ไม่หวังดีและ�
 
 ## 3. เพิ่ม Security use cases (ที่รับมือ Misuse cases)
 
-![Shot 3: Security use cases](imgs/misuse-case/shot3.png)
+![Shot 3: Security use cases](https://warincode.github.io/imgs/misuse-case/shot3.png)
 
 _ภาพนี้เพิ่มสิ่งที่ระบบต้องทำเพื่อรับมือกับ Misuse cases ใน shot ที่ 2 โดยมี **Application / Server** เป็นผู้ทำงานทั้งหมด_
 
